@@ -27,7 +27,7 @@ Permite **minimizar cualquier ventana hacia el área de notificación (System Tr
 
 ---
 
-## 🚀 Mejoras y Novedades (v0.2.0)
+## 🚀 Mejoras y Novedades (v0.2.1)
 
 1. **Soporte para aplicaciones modernas (Electron, CSD, Chrome, Spotify, Discord, VS Code, etc.):**
    - Intercepta clics sobre el botón de minimizar incluso en aplicaciones sin marco tradicional de Windows mediante hit-testing heurístico.

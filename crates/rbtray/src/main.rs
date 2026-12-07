@@ -172,8 +172,8 @@ fn load_blacklist() -> Vec<String> {
   "hotkeys": {
     "minimizeForeground": "Ctrl + Win + Down",
     "restoreLast": "Ctrl + Win + Up",
-    "restoreAll": "Ctrl + Win + Right",
-    "minimizeAll": "Ctrl + Win + Left"
+    "restoreAll": "Ctrl + Win + Alt + Up",
+    "minimizeAll": "Ctrl + Win + Alt + Down"
   }
 }"#;
     let _ = fs::write(&path, default_json);
@@ -420,8 +420,8 @@ unsafe fn show_context_menu(main_hwnd: HWND) {
 
     let restore_str: Vec<u16> = "Restaurar esta ventana\0".encode_utf16().collect();
     let close_str: Vec<u16> = "Cerrar esta ventana\0".encode_utf16().collect();
-    let restore_all_str: Vec<u16> = "Restaurar todas las ventanas (Ctrl+Win+Right)\0".encode_utf16().collect();
-    let minimize_all_str: Vec<u16> = "Minimizar todas las ventanas (Ctrl+Win+Left)\0".encode_utf16().collect();
+    let restore_all_str: Vec<u16> = "Restaurar todas las ventanas (Ctrl+Win+Alt+↑)\0".encode_utf16().collect();
+    let minimize_all_str: Vec<u16> = "Minimizar todas las ventanas (Ctrl+Win+Alt+↓)\0".encode_utf16().collect();
     let close_all_str: Vec<u16> = "Cerrar todas las ventanas\0".encode_utf16().collect();
     let about_str: Vec<u16> = "Acerca de RBTray-rs\0".encode_utf16().collect();
     let exit_str: Vec<u16> = "Salir de RBTray-rs\0".encode_utf16().collect();
@@ -593,7 +593,7 @@ unsafe extern "system" fn wnd_proc(hwnd: HWND, msg: u32, w_param: WPARAM, l_para
                 IDM_ABOUT => {
                     let title: Vec<u16> = "Acerca de RBTray-rs\0".encode_utf16().collect();
                     let desc: Vec<u16> = concat!(
-                        "RBTray-rs v0.2.0\n\n",
+                        "RBTray-rs v0.2.1\n\n",
                         "Minimiza cualquier ventana al área de notificación con clic derecho o atajos de teclado.\n\n",
                         "Atajos globales:\n",
                         "• Ctrl + Win + Abajo: Minimizar ventana activa\n",

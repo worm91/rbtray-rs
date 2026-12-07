@@ -27,7 +27,7 @@ It allows you to **minimize almost any application window directly to the Window
 
 ---
 
-## 🚀 Features & Improvements (v0.2.0)
+## 🚀 Features & Improvements (v0.2.1)
 
 1. **Modern App Support (Electron, Chrome, Discord, Spotify, VS Code, Slack, CSD):**
    - Intercepts minimize button clicks even on frameless or client-side decorated windows using heuristic geometry and hit-testing.

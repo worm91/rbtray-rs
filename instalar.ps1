@@ -1,4 +1,4 @@
-# Script de instalación para RBTray-rs
+﻿# Script de instalación para RBTray-rs
 $ErrorActionPreference = "Stop"
 
 Write-Host "=== Instalador de RBTray-rs ===" -ForegroundColor Cyan
@@ -62,8 +62,8 @@ $psi.WorkingDirectory = $installDir
 $psi.UseShellExecute = $true
 [System.Diagnostics.Process]::Start($psi) | Out-Null
 
-Write-Host "`n✓ ¡Instalación completada con éxito!" -ForegroundColor Cyan
-Write-Host "• Ubicación: $installDir" -ForegroundColor White
-Write-Host "• Ya está en ejecución en segundo plano (completamente silencioso)." -ForegroundColor White
-Write-Host "• Iniciará automáticamente cada vez que inicies sesión en Windows." -ForegroundColor White
-Write-Host "• Para desinstalar en cualquier momento, ejecuta: desinstalar.ps1" -ForegroundColor Gray
+Write-Host "`n[OK] Instalacion completada con exito!" -ForegroundColor Cyan
+Write-Host "- Ubicacion: $installDir" -ForegroundColor White
+Write-Host "- Ya esta en ejecucion en segundo plano (completamente silencioso)." -ForegroundColor White
+Write-Host "- Iniciara automaticamente cada vez que inicies sesion en Windows." -ForegroundColor White
+Write-Host "- Para desinstalar en cualquier momento, ejecuta: desinstalar.ps1" -ForegroundColor Gray
